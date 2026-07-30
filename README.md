@@ -173,6 +173,4 @@ LinkedIn: https://www.linkedin.com/in/sharanya-devadiga-4baa9630b
 
 ## 🔗 Live Dashboard
 
-## 🔗 Live Dashboard
-
 [Customer Support Analytics Dashboard](https://customer-support-analytics-mxv6gzpuqetwswhypgawfu.streamlit.app/)
